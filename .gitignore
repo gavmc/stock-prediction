@@ -20,6 +20,8 @@ env/
 
 # Generated data (downloaded stock data)
 v1/data/*.csv
+v1/mnist_train.csv
+v1/mnist_test.csv
 
 # Model weights
 v1/results/*.h5
